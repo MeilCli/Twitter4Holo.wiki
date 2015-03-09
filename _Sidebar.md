@@ -1,2 +1,3 @@
 [Home](Home)  
-[Aclog](Aclog)
+[Aclog](Aclog)  
+[Query](Query)
